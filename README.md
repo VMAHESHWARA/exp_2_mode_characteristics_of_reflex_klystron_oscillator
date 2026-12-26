@@ -69,11 +69,13 @@ As the bunches pass back through the resonator grids they interact with the gap 
 
 ## Observation
 
-*(Include your own table relevant to the experiment.)*
+<img width="1600" height="1423" alt="image" src="https://github.com/user-attachments/assets/58f7ce14-bf81-4d58-bfd3-de99ed7b0d62" />
+
 
 ## Graph
 
-*(Include your own graph relevant to the experiment.)*
+<img width="1041" height="912" alt="image" src="https://github.com/user-attachments/assets/51da1686-0b13-492e-8d3c-476ac9d6a659" />
+
 
 ## Precautions
 
@@ -89,5 +91,5 @@ As the bunches pass back through the resonator grids they interact with the gap 
 10. Do not increase the repeller voltage beyond −70 V; it should stay between −70 V and 270 V.
 
 ## Conclusion
+Thus, the mode characteriistics of reflex klystron and the parameters are found successfully.
 
-*(Write your own.)*
